@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — a survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10140e; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #game { display: block; width: 1280px; height: 720px; max-width: 100vw; max-height: calc(100vh - 44px); background: #1d2b1a; }
+  #status { color: #c8ccd4; font-size: 14px; padding: 10px 0; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" aria-live="polite">Emberfall Vale — gather by day, survive the night.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
